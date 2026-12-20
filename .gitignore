@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated data (re-create with `make data`)
+data/*
+!data/.gitkeep
+*.duckdb
+*.duckdb.wal
+
+# Generated report artifacts (the decision memo IS committed)
+reports/figures/*
+!reports/figures/.gitkeep
+reports/*.json
+
+# Environment / secrets
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+# Local-first: no external services are needed (DuckDB runs in-process).
+# Two ways to use the same image:
+#   docker compose run --rm pipeline   -> generate data, run analysis, run tests
+#   docker compose up lab              -> JupyterLab on http://localhost:8888
+services:
+  pipeline:
+    build: .
+    image: shopstats:latest
+    command: ["make", "all"]
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+
+  lab:
+    image: shopstats:latest
+    build: .
+    command: >
+      jupyter lab --ip=0.0.0.0 --port=8888 --no-browser
+      --IdentityProvider.token=${JUPYTER_TOKEN:-changeme}
+    ports:
+      - "127.0.0.1:8888:8888"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./:/app

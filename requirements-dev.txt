@@ -1,0 +1,8 @@
+-r requirements.txt
+pytest>=8,<10
+ruff>=0.5,<1
+pyyaml>=6,<7
+# notebooks (build + execute)
+nbformat>=5.9,<6
+nbclient>=0.10,<1
+ipykernel>=6.29,<8
