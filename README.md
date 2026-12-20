@@ -1,3 +1,5 @@
+![10-data-science-foundations](docs/cover.png)
+
 # Data Science Foundations for Data Engineers: E-commerce Experimentation and Analytics
 
 > **Printable guide:** this README, every learning doc and the interview prep are also bundled as one PDF in [docs/GUIDE.pdf](docs/GUIDE.pdf).
